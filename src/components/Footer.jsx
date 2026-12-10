@@ -20,7 +20,7 @@ const Footer = () => {
             </ul>
         </div>
         <div className="mt-8 text-md">
-            <p>Netflix India</p>
+            <p>CineGPT Demo</p>
         </div>
     </div>
   )

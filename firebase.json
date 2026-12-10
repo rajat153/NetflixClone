@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "cinegpt-app-16623",
     "public": "dist",
     "ignore": [
       "firebase.json",

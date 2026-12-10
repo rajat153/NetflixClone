@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none" role="img" aria-label="CineGPT Logo">
+  <defs>
+    <linearGradient id="cineRed" x1="0" y1="0" x2="240" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF2E43"/>
+      <stop offset="100%" stop-color="#D90429"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded play emblem -->
+  <rect x="4" y="9" width="42" height="42" rx="10" fill="url(#cineRed)"/>
+  <path d="M20 19.5L36.5 30L20 40.5V19.5Z" fill="#FFFFFF"/>
+  <!-- Sparkle accent for AI/GPT -->
+  <path d="M45 10L46.8 14.2L51 16L46.8 17.8L45 22L43.2 17.8L39 16L43.2 14.2L45 10Z" fill="#FBBF24"/>
+  <!-- Wordmark -->
+  <text x="58" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">CINE<tspan fill="#FF2E43">GPT</tspan></text>
+</svg>
+
