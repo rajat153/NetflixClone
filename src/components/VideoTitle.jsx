@@ -1,3 +1,5 @@
+import { FaPlay } from "react-icons/fa";
+import { FaCircleInfo } from "react-icons/fa6";
 
 const VideoTitle = ({title, overview}) => {
   return (
@@ -5,8 +7,8 @@ const VideoTitle = ({title, overview}) => {
       <h1 className='text-lg md:text-2xl font-bold text-center sm:text-left'>{title}</h1>
       <p className='hidden sm:line-clamp-2 md:line-clamp-none md:block py-2 w-2/4 text-lg overflow-hidden'>{overview}</p>
       <div className="flex gap-2 items-center justify-center sm:justify-start">
-      <button className='bg-white text-black outline-0 px-10 py-2 rounded-lg text-xl hover:opacity-80'>Play</button>
-      <button className='bg-gray-400 text-white outline-0 px-10 py-2  rounded-lg text-xl'>More Info</button>
+      <button className='bg-white text-black outline-0 px-10 py-2 rounded-lg text-xl hover:opacity-80 hover:cursor-pointer'><span className="inline-flex items-center gap-2"><FaPlay/>Play</span></button>
+      <button className='bg-gray-400 text-white outline-0 px-10 py-2  rounded-lg text-xl hover:cursor-pointer'><span className="inline-flex items-center gap-2"><FaCircleInfo/>Info</span></button>
       </div>
     </div>
   )

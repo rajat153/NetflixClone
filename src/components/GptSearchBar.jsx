@@ -7,7 +7,7 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 import { localURL, liveURL } from "../../utils/url";
 import { addGptMoviesResult } from '../../utils/gptSlice';
 const genAI = new GoogleGenerativeAI(GEMINIAI_KEY)
-const model = genAI.getGenerativeModel({model : 'gemini-2.0-flash'})
+const model = genAI.getGenerativeModel({model : 'gemini-3.8-flash'})
 
 
 const GptSearchBar = () => {
@@ -37,7 +37,7 @@ const GptSearchBar = () => {
     <div className='pt-[20%] flex justify-center'>
         <form className='bg-black w-screen sm:w-1/2 grid grid-cols-6 sm:grid-cols-12' onSubmit={(e)=>e.preventDefault()}>
             <input ref={searchText} className=' bg-white p-4 m-4 col-span-9 rounded-sm outline-0' placeholder={lng[lang].searchBarPlaceHolder}/>
-            <button className='col-span-6 sm:col-span-3 py-2 px-2 m-4 bg-red-700 text-white rounded-lg' onClick={handleGptSearch}>{lng[lang].search}</button>
+            <button className='col-span-6 sm:col-span-3 py-2 px-2 my-4 mx-2 bg-red-700 text-white rounded-lg cursor-pointer' onClick={handleGptSearch}>{lng[lang].search}</button>
         </form>
     </div>
   )

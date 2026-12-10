@@ -2,7 +2,7 @@ import { auth } from "../../utils/firebase"
 import { useEffect } from 'react';
 import { signOut, onAuthStateChanged } from "firebase/auth";
 import { useSelector } from "react-redux";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { useDispatch } from 'react-redux';
 import { addUser, removeUser } from '../../utils/userSlice';
 import { LOGO, USER_DEFAULT_LOGO } from "../../utils/constants";
@@ -55,15 +55,15 @@ const Header = () => {
         <img className = 'w-44' src={LOGO} alt="netflix logo" /> 
         { user && <div className=" flex items-center">
           <p className="text-white">Welcome {user?.displayName}</p>
-         {showGptSearch && <select className="pr-1 bg-gray-900 text-white ml-1" onChange={handleLngChng}>
+         {showGptSearch && <select className="p-2 bg-gray-900 text-white ml-1 cursor-pointer rounded-lg outline-0" onChange={handleLngChng}>
           {SUPPORTED_LNG.map((item)=>{
             return <option key = {item.identifier} value={item.identifier}>{item.name}</option>
           })}
          </select>}
          {/* <p>{user?.displayName}</p> */}
-         <button onClick={handleGPTSeach} className="py-2 px-2 mx-1 bg-purple-500 text-white rounded-lg cursor-pointer">{showGptSearch ? 'HomePage' : 'GPT Search' }</button>
-         <img className="hidden sm:inline-block w-12" src= {USER_DEFAULT_LOGO} alt="" />
-         <button className="text-white px-1" onClick={handleClick}>SignOut</button>
+         <button onClick={handleGPTSeach} className="py-2 px-2 mx-1 bg-red-700 text-white rounded-lg cursor-pointer">{showGptSearch ? 'HomePage' : 'GPT Search' }</button>
+         <img className="hidden sm:inline-block w-12 rounded-lg cursor-pointer" src= {USER_DEFAULT_LOGO} alt="" />
+         <button className="text-white p-2 mx-1 bg-red-700 rounded-lg cursor-pointer" onClick={handleClick}>SignOut</button>
         </div>}
     </div>
   )
